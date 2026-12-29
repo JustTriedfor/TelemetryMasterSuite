@@ -12,4 +12,4 @@ The [MIT license](LICENSE) covers the code and the dash layout. The car pictures
 
 `TelemetryMasterSuite_v1_4.simhubdash`, the current dash, does not use them on its pages. The preview picture in the package is a screenshot of the first dash and does show them.
 
-`template_extracted/` is a dash exported from SimHub, kept to document the file format. It is not covered either.
+`template_extracted/` is an empty dash exported from SimHub that the build uses as its template. It is not covered either.
