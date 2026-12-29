@@ -1,6 +1,6 @@
 # Performance: why 1.0.0 lagged and what 1.1 does about it
 
-> **Working note.** Written while 1.1 was built, from three rounds of independent analysis (subagents with different briefs) plus measurements. Every claim is labelled **measured**, **read from code**, **inferred** or **guess**. Paths are relative to the repository root. For the user-facing summary read [README.md](../../README.md#performance).
+> **Working note.** Written while 1.1 was built, from three rounds of independent analysis (subagents with different briefs) plus measurements. Every claim is labelled **measured**, **read from code**, **inferred** or **guess**. Paths are relative to the repository root. For the user-facing summary read [the guide](../GUIDE.md#performance).
 
 ## The problem
 The owner drove with 1.0.0 for a long time and reported that it is very laggy. Nothing in the logs or settings showed an overload, so the cause was not known when this work started.

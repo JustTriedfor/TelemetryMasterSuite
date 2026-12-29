@@ -30,7 +30,7 @@ How `TelemetryMasterSuite_v1_4` came to be three pages, and the rules it is draw
 - **Page 1:** car and four load bars (x 24 to 424), beta, grip word and balance verdict in the middle, nine cells with a pointer, the corner chips, four trace lanes (80 points at 100 ms is 8 s; the chart draws inside a 10 px margin of its item), four slip tiles with a 0 to 8 degree bar and ticks at 3 and 6, brake and throttle bars (100x300), the TC and ABS squares.
 - **Page 2:** four 600x410 tyre cards, four 80x220 suspension bars with a peak tick, a g-g circle (1.5 g outer, 1 g inner) with a dot at two bound coordinates, the lap's peak g as text.
 - **Page 3:** braking zone rows and corner rows (several times the old size), four disc cards, the last lock-up, the event list (5 rows), the lock-ups this lap.
-- **Pop-up timing:** see README, [Pages](../../README.md#pages). The numbers are in `TMS_GL`.
+- **Pop-up timing:** see the guide, [Pages](../GUIDE.md#pages). The numbers are in `TMS_GL`.
 
 ## What was dropped and why
 

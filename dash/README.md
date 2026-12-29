@@ -17,4 +17,4 @@ The packager also copies `lib/physics.js` and `lib/adapters.js` into the package
 
 `out/` holds more while you work (the unzipped build folders and HTML previews). That is build output and is not committed; only the `.simhubdash` packages are.
 
-How to install the dash, what each panel shows, how to rebuild it and the known limits are in the [main README](../README.md).
+How to install the dash, how to rebuild it and the known limits are in the [main README](../README.md). What each panel shows is in the [dashboard guide](../docs/GUIDE.md).

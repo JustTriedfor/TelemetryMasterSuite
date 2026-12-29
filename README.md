@@ -25,7 +25,7 @@ The pictures are drawn from a simulated lap. **[The dashboard guide](docs/GUIDE.
 
 ## Status
 
-- **1.4** is the current dash. Its thresholds have not been checked against a real car: see `TO_VERIFY.md` section AA.
+- **1.4** is the current dash. Its thresholds, colours and flash rates have not been checked while driving, only in SimHub's client and on one held frame of a real session: see `TO_VERIFY.md` section AA.
 - **1.0.0** has been driven in Assetto Corsa (Nordschleife, Zandvoort). The Competizione side was built from SimHub's property list and checked offline only.
 - Built for **SimHub 9.12.9**. iRacing is not supported yet.
 
@@ -105,6 +105,6 @@ See `CHANGELOG.md`.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). The license covers the code and the dash layout. The car and steering-wheel pictures (`dash/assets/car_*`, `dash/assets/wheel_*` and `mock/assets/`) were cut from third-party images and are not covered by it.
+MIT, see [LICENSE](LICENSE). The license covers the code and the dash layout. The car and steering-wheel pictures were cut from third-party images and are not covered by it. They are also inside every dash package except 1.4: see [LICENSE-ASSETS.md](LICENSE-ASSETS.md).
 
 Unofficial. Not affiliated with SimHub, Kunos Simulazioni or MOZA Racing.
