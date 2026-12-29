@@ -105,6 +105,6 @@ See `CHANGELOG.md`.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). The license covers the code and the dash layout. The car and steering-wheel pictures were cut from third-party images and are not covered by it. They are also inside every dash package except 1.4: see [LICENSE-ASSETS.md](LICENSE-ASSETS.md).
+MIT, see [LICENSE](LICENSE). The license covers the code and the dash layout. The car and steering-wheel pictures were cut from third-party images and are not covered by it. They are also inside the dash packages, in 1.4 only in the preview picture: see [LICENSE-ASSETS.md](LICENSE-ASSETS.md).
 
 Unofficial. Not affiliated with SimHub, Kunos Simulazioni or MOZA Racing.
